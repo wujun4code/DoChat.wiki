@@ -21,3 +21,6 @@ DoChat 是使用 [ionic2](http://ionicframework.com/docs/v2/) 框架为基础，
 * [皮肤](customize-theme)
 * [好友关系](customize-user-logic)
 * [功能开关](functional-switch)
+
+**开发日志**
+* [比微信更深一步 - DoChat 聊天记录缓存策略](dev-msg_cache)

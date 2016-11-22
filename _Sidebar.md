@@ -18,4 +18,4 @@
 * [功能开关](functional-switch)
 
 **开发日志**
-* [比微信更深一步 - DoChat 聊天记录缓存策略]
+* [比微信更深一步 - DoChat 聊天记录缓存策略](dev-msg_cache)
