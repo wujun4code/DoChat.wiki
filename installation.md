@@ -11,7 +11,7 @@ $ npm install -g ionic cordova
 ## 获取本项目源代码
 
 ```sh
-$  git clone https://github.com/wujun4code/ChatKit-ionic2.git
+$  git clone https://github.com/wujun4code/DoChat.git
 ```
 
 
