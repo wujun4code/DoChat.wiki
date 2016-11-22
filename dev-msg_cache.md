@@ -20,6 +20,8 @@
 ### 1.本地一条都没有
 
 <img src="img/seq-01.svg"/>
+[[img/seq-01.svg]]
+![seq1](img/seq-01.svg)
 
 ### 2.本地有足够数量的缓存，提供首次加载
 
